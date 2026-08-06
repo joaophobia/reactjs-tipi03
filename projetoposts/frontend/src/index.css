@@ -1,5 +1,5 @@
 .btn{
-    background-color: #2351a7;
+    background-color: #000000;
     color: #fff;
     border-radius: 5px;
     padding: 0.6rem 1rem;
@@ -29,3 +29,4 @@ input, textarea{
     border: 1px solid #ccc;
     width: 100%;
 } 
+
